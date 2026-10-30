@@ -282,7 +282,7 @@ class Post
         file_put_contents_as_dir_owner($dest_path, $output_html);
     }
 
-    public function write_index_sequence($dest_path, $title, $type, array $posts, $template = 'main.html', $archive_array = false, $posts_per_page = 20)
+    public static function write_index_sequence($dest_path, $title, $type, array $posts, $template = 'main.html', $archive_array = false, $posts_per_page = 20)
     {
         $sequence = 0;
         $new_dest_path = $dest_path;
